@@ -1,0 +1,30 @@
+[package]
+name = "sim_wasm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+wasm-bindgen = { workspace = true }
+js-sys = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde-wasm-bindgen = { workspace = true }
+log = { workspace = true }
+bevy_ecs = { workspace = true }
+sim_core = { path = "../sim_core" }
+sim_ecs = { path = "../sim_ecs" }
+sim_economy = { path = "../sim_economy" }
+sim_population = { path = "../sim_population" }
+sim_logistics = { path = "../sim_logistics" }
+sim_government = { path = "../sim_government" }
+sim_politics = { path = "../sim_politics" }
+sim_law = { path = "../sim_law" }
+sim_military = { path = "../sim_military" }
+sim_finance = { path = "../sim_finance" }
+sim_events = { path = "../sim_events" }
+sim_rules = { path = "../sim_rules" }
+sim_analytics = { path = "../sim_analytics" }
+shared_dto = { path = "../shared_dto" }
