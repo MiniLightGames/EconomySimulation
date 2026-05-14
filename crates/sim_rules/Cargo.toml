@@ -1,0 +1,13 @@
+[package]
+name = "sim_rules"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy_ecs = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+log = { workspace = true }
+sim_core = { path = "../sim_core" }
+sim_ecs = { path = "../sim_ecs" }
+sim_events = { path = "../sim_events" }
